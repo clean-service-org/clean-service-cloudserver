@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: clean-service-cloudserver
+  profiles:
+    active: native
+  cloud:
+    config:
+      server:
+        native:
+          searchLocations: classpath:/configurations
+server:
+  port: 8989
+
